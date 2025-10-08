@@ -39,9 +39,9 @@ public final class WhitelistUpdates extends JavaPlugin implements Listener {
 			return;
 		}
 
-		var player = event.getPlayer();
+		var player = event.getPlayerProfile();
 		var name = player.getName();
-		var uuid = player.getUniqueId();
+		var uuid = player.getId();
 		if (event.getStatus() == WhitelistStateUpdateEvent.WhitelistStatus.ADDED) {
 			sendAddMessage(name, uuid);
 		} else {
