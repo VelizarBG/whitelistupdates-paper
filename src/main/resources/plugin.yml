@@ -1,6 +1,6 @@
 name: whitelistupdates-paper
-version: '1.0.0'
+version: '${version}'
 main: velizarbg.whitelistupdates.WhitelistUpdates
-api-version: '1.21'
+api-version: '26.2'
 authors: [ VelizarBG ]
 description: Sends whitelist updates to a Discord channel via a webhook
